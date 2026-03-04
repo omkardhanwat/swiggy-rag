@@ -5,4 +5,11 @@ numpy
 scikit-learn
 ollama
 pandas
+pymupdf
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+ollama
+pandas
 tqdm
